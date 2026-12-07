@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-governance)](https://m8ven.ai/mcp/apumiaaifund/apumia-governance?s=readme)
+
 <p align="center"><img src="docs/logo.png" alt="APUMIA Governance" width="200"/></p>
 
 # APUMIA Governance — PQC ML-DSA-65 & Merkle Evidence System
